@@ -1,0 +1,6 @@
+@EcoLens.API_HostAddress = http://localhost:5186
+
+GET {{EcoLens.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
